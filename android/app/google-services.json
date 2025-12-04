@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "716852362083",
+    "project_id": "sphinx-chat-app",
+    "storage_bucket": "sphinx-chat-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:716852362083:android:54f325cb7e9a97006d7156",
+        "android_client_info": {
+          "package_name": "com.example.chat_with_sphinx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7YGFf8xQvzrEONWxseHihsxrv5igRQRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
